@@ -41,7 +41,7 @@
         "https://fateatlas.net/sources/bazi-or-ziwei",
         "https://fateatlas.net/sources/how-to-read-bazi-chart",
         "https://fateatlas.net/sources/how-to-read-bazi-periods",
-        "https://fateatlas.net/sources/period-tools.html",
+        "https://fateatlas.net/sources/period-tools",
         "https://fateatlas.net/sources/true-solar-time"
       ]
     },
@@ -67,8 +67,8 @@
         }
       ],
       "relatedSources": [
+        "https://fateatlas.net/sources/chenggu",
         "https://fateatlas.net/sources/chenggu-late-zi",
-        "https://fateatlas.net/sources/chenggu.html",
         "https://fateatlas.net/sources/true-solar-time"
       ]
     },
@@ -251,11 +251,11 @@
       "relatedSources": [
         "https://fateatlas.net/sources/bazi-or-ziwei",
         "https://fateatlas.net/sources/how-to-read-ziwei-chart",
-        "https://fateatlas.net/sources/north-ziwei-pair.html",
-        "https://fateatlas.net/sources/north-ziwei.html",
+        "https://fateatlas.net/sources/north-ziwei",
+        "https://fateatlas.net/sources/north-ziwei-pair",
         "https://fateatlas.net/sources/overseas-birth-time",
         "https://fateatlas.net/sources/overseas-birth-time-en",
-        "https://fateatlas.net/sources/period-tools.html",
+        "https://fateatlas.net/sources/period-tools",
         "https://fateatlas.net/sources/true-solar-time",
         "https://fateatlas.net/sources/uncertain-birth-time",
         "https://fateatlas.net/sources/why-ziwei-charts-differ",
@@ -282,17 +282,17 @@
       "description": "用同一份出生资料对照四柱与十二宫，了解两种读法。"
     },
     {
+      "url": "https://fateatlas.net/sources/chenggu",
+      "name": "称骨：农历换算、重量表与算例",
+      "description": "固定重量表、闰月与晚子时的规则核对。"
+    },
+    {
       "url": "https://fateatlas.net/sources/chenggu-late-zi",
       "name": "称骨遇到晚子时，用哪一天的日重？",
       "description": "同一条 23:30 记录，按当日和按次日分别计算，找出两种称骨结果差在哪里。"
     },
     {
-      "url": "https://fateatlas.net/sources/chenggu.html",
-      "name": "称骨：农历换算、重量表与算例",
-      "description": "固定重量表、闰月与晚子时的规则核对。"
-    },
-    {
-      "url": "https://fateatlas.net/sources/chinese-tools.html",
+      "url": "https://fateatlas.net/sources/chinese-tools",
       "name": "中国命理：双盘、历法与起卦说明",
       "description": "说明合盘结构、万年历与金钱起卦的输入及边界。"
     },
@@ -324,14 +324,14 @@
       "description": "用积年 359 至 361 核对两层同时换挡，并看清为什么起点上的边界不重复计数。"
     },
     {
-      "url": "https://fateatlas.net/sources/north-ziwei-pair.html",
-      "name": "北派紫微：双盘结构对照",
-      "description": "说明双盘宫位与四化对照的公开口径。"
-    },
-    {
-      "url": "https://fateatlas.net/sources/north-ziwei.html",
+      "url": "https://fateatlas.net/sources/north-ziwei",
       "name": "北派紫微：规则与资料来源",
       "description": "区分北派阅读规则、引擎计算及待核验部分。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/north-ziwei-pair",
+      "name": "北派紫微：双盘结构对照",
+      "description": "说明双盘宫位与四化对照的公开口径。"
     },
     {
       "url": "https://fateatlas.net/sources/overseas-birth-time",
@@ -344,7 +344,7 @@
       "description": "An English guide to local clock time, daylight saving and date changes."
     },
     {
-      "url": "https://fateatlas.net/sources/period-tools.html",
+      "url": "https://fateatlas.net/sources/period-tools",
       "name": "紫微与八字运限：计算规则与边界",
       "description": "说明紫微运限和八字岁运使用的口径。"
     },
@@ -366,7 +366,7 @@
       "description": "用一个算例核对经度修正、出生时的UTC偏移与跨日问题。"
     },
     {
-      "url": "https://fateatlas.net/sources/tuibeitu.html",
+      "url": "https://fateatlas.net/sources/tuibeitu",
       "name": "推背图：版本与六十象阅读",
       "description": "核对金批本版本、象次、图、谶、颂与批注。"
     },
