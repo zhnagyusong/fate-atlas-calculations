@@ -24,7 +24,7 @@ sqlite3 build/fateatlas-content.sqlite "SELECT title, url FROM sources ORDER BY 
 
 ## 数据更新 / Update process
 
-改动先在网站发布。之后在 Actions → **Public content catalog** → **Run workflow** 生成候选 JSON、SQLite 和差异报告。手动入口在这个 workflow 合入默认分支后出现。也可从本地运行：
+改动先在网站发布。更改目录代码、JSON 或工作流的提交合入主分支后，会自动对比正式站。也可在 Actions → **Public content catalog** → **Run workflow** 手动对比。打开该次运行的 **fateatlas-public-content-candidate**，其中有候选 JSON、SQLite 和差异报告。外部 fork 的 PR 仅执行离线重建。也可从本地运行：
 
 ```sh
 python3 content-db/catalog.py refresh --output build/catalog-candidate.json
