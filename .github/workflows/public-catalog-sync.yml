@@ -1,0 +1,63 @@
+name: Scheduled public catalog sync
+on:
+  schedule:
+    # 09:17 Asia/Shanghai (UTC+08:00), daily.
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/public-catalog-sync.yml'
+permissions:
+  contents: read
+concurrency:
+  group: public-catalog-sync-main
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.repository == 'zhnagyusong/fate-atlas-calculations' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: refs/heads/main
+      - name: Verify catalog tools
+        run: python3 -m unittest discover -s content-db
+      - name: Fetch and validate the official public catalog
+        run: |
+          mkdir -p build
+          python3 content-db/catalog.py refresh --output build/catalog-candidate.json > build/catalog-diff.json
+          cat build/catalog-diff.json
+          python3 content-db/catalog.py build --input build/catalog-candidate.json --db build/fateatlas-content.sqlite
+      - uses: actions/upload-artifact@v6
+        with:
+          name: fateatlas-catalog-sync
+          path: |
+            build/catalog-candidate.json
+            build/catalog-diff.json
+            build/fateatlas-content.sqlite
+          if-no-files-found: error
+          retention-days: 14
+      - name: Publish only a changed catalog to main
+        shell: bash
+        run: |
+          target=content-db/catalog.json
+          candidate=build/catalog-candidate.json
+          if cmp -s "$target" "$candidate"; then
+            printf '%s\n' 'The website and main already match; no commit was created.' | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cp -- "$candidate" "$target"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$target"
+          git commit --only -m 'Sync the published Fate Atlas content catalog' -- "$target"
+          if git push origin HEAD:refs/heads/main; then
+            printf 'Published public catalog commit: %s\n' "$(git rev-parse --short HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            printf '%s\n' 'The push was rejected. Main was not overwritten; the candidate is in the run artifacts.' | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
