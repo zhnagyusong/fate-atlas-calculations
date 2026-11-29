@@ -22,7 +22,13 @@ sqlite3 build/fateatlas-content.sqlite "SELECT title, url FROM sources ORDER BY 
 | answers | 方法问答，简中和英文分开 |
 | metadata | 数据源网址、版本和数据摘要 |
 
-## 数据更新 / Update process
+## 定时同步 / Scheduled sync
+
+**Scheduled public catalog sync** 每天北京时间 **09:17** 运行（UTC 01:17）。也可在 Actions → **Scheduled public catalog sync** → **Run workflow** 选择 `main` 立即同步。先校验官网公开数据及其 sitemap，再构建 SQLite。只有内容变化时才提交 `content-db/catalog.json` 到 `main`；官网、账号和支付资料不在写入范围内。
+
+每次成功构建都会上传 **fateatlas-catalog-sync**，含候选 JSON、SQLite 与差异报告，保留 14 天。如果校验失败，不写主分支；如果推送被拒，已生成的文件仍能下载，不会强制覆盖主分支。只有这个同步工作流的 `main` 任务有仓库内容写权限。
+
+## 手动预览 / Preview without publishing
 
 改动先在网站发布。更改目录代码、JSON 或工作流的提交合入主分支后，会自动对比正式站。也可在 Actions → **Public content catalog** → **Run workflow** 手动对比。打开该次运行的 **fateatlas-public-content-candidate**，其中有候选 JSON、SQLite 和差异报告。外部 fork 的 PR 仅执行离线重建。也可从本地运行：
 
@@ -32,6 +38,6 @@ git diff --no-index content-db/catalog.json build/catalog-candidate.json
 python3 content-db/catalog.py build --input build/catalog-candidate.json --db build/fateatlas-content-candidate.sqlite
 ```
 
-刷新只访问 fateatlas.net 的两个固定公开地址，拒绝重定向，并核对规范 URL、关联和 sitemap 日期。审查差异后，将候选 JSON 替换为新的 `content-db/catalog.json`，通过 PR 更新快照。Actions 只读仓库并生成制品，不自动写主分支或修改线上站点；不要提交 SQLite、构建结果或原始响应。收录、曝光及引用数据仍在各自后台或私有文件中管理。
+刷新只访问 fateatlas.net 的两个固定公开地址，拒绝重定向，并核对规范 URL、关联和 sitemap 日期。这个预览工作流只读，不自动写主分支；正式同步由上面的定时工作流负责。不要提交 SQLite、构建结果或原始响应。收录、曝光及引用数据仍在各自后台或私有文件中管理。
 
 The database can be rebuilt from the reviewed JSON and schema. The SHA-256 in SQLite fingerprints the catalog payload, not the website version or indexing state.
