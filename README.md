@@ -78,6 +78,10 @@ Eleven source documents are catalogued by title, file hash and reviewed scope. O
 
 `calculateZiwei(engine, birth)` takes an explicitly supplied iztro-compatible engine; the Node example uses the bundled MIT iztro 2.6.1 CJS adapter. `buildNorthZiwei(chart)` can also analyze a complete supplied chart without running a placement engine.
 
+## Public website content catalog
+
+The optional [public SQLite content catalog](content-db/README.md) indexes published guides, methods and bilingual tool questions. It is separate from the calculation library and never connects to the website account or billing database.
+
 ## Technical notes
 
 - [Huangji and Shaozi rules: why a changed hexagram is not a life chart](docs/huangji-shaozi.md)
