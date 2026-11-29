@@ -1,0 +1,38 @@
+name: Public content catalog
+on:
+  pull_request:
+    paths:
+      - 'content-db/**'
+      - '.github/workflows/content-catalog.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'content-db/**'
+      - '.github/workflows/content-catalog.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify schema and public seed
+        run: python3 -m unittest discover -s content-db
+      - name: Rebuild the SQLite catalog
+        run: python3 content-db/catalog.py build --db build/fateatlas-content.sqlite
+      - name: Fetch and compare the current public catalog
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          set -o pipefail
+          python3 content-db/catalog.py refresh --output build/catalog-candidate.json | tee build/catalog-diff.json
+          python3 content-db/catalog.py build --input build/catalog-candidate.json --db build/fateatlas-content-candidate.sqlite
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fateatlas-public-content
+          path: build/
+          if-no-files-found: error
+          retention-days: 14
