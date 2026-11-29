@@ -17,22 +17,36 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Verify schema and public seed
         run: python3 -m unittest discover -s content-db
       - name: Rebuild the SQLite catalog
         run: python3 content-db/catalog.py build --db build/fateatlas-content.sqlite
-      - name: Fetch and compare the current public catalog
-        if: github.event_name == 'workflow_dispatch'
-        run: |
-          set -o pipefail
-          python3 content-db/catalog.py refresh --output build/catalog-candidate.json | tee build/catalog-diff.json
-          python3 content-db/catalog.py build --input build/catalog-candidate.json --db build/fateatlas-content-candidate.sqlite
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: fateatlas-public-content
+          path: build/fateatlas-content.sqlite
+          if-no-files-found: error
+          retention-days: 14
+  compare-live-catalog:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Fetch and compare public content
+        run: |
+          mkdir -p build
+          python3 content-db/catalog.py refresh --output build/catalog-candidate.json > build/catalog-diff.json
+          cat build/catalog-diff.json
+          python3 content-db/catalog.py build --input build/catalog-candidate.json --db build/fateatlas-content-candidate.sqlite
+      - uses: actions/upload-artifact@v6
+        with:
+          name: fateatlas-public-content-candidate
           path: build/
           if-no-files-found: error
           retention-days: 14
