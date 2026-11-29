@@ -11,3 +11,7 @@ coverage/
 *.doc
 *.docx
 research-private/
+
+# Generated public catalog artifacts.
+/build/
+/content-db/__pycache__/

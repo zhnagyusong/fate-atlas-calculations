@@ -1,0 +1,396 @@
+{
+  "schema": 1,
+  "url": "https://fateatlas.net",
+  "methods": [
+    {
+      "id": "bazi",
+      "name": "八字四柱",
+      "url": "https://fateatlas.net/bazi",
+      "englishUrl": "https://fateatlas.net/bazi?lang=en",
+      "region": "china",
+      "intro": "查看年、月、日、时四柱、藏干与五行分布，并核对节气月界和晚子时。登录账号可免费体验一次。",
+      "answers": [
+        {
+          "q": "八字基础体验能看什么？",
+          "a": "账号首次基础体验展示四柱、藏干与五行明细。五行数量不直接等于喜用神判断。",
+          "enQ": "What does a basic Bazi chart show?",
+          "enA": "The first basic reading shows the Four Pillars, hidden stems and counts for the Five Elements. Those counts alone do not identify a favorable element."
+        },
+        {
+          "q": "八字年柱按立春还是春节？",
+          "a": "本站以立春的交接时刻为年界，以十二个节为月界。春节用于划分农历年份；如果立春早于春节，两种年份标签会有几天不同。",
+          "enQ": "Does the Bazi year pillar change at Li Chun or Lunar New Year?",
+          "enA": "Fate Atlas changes the year pillar at the Li Chun solar term. Lunar New Year begins the lunar calendar year, so the two labels can differ around the boundary."
+        },
+        {
+          "q": "八字按农历月份排月柱吗？",
+          "a": "八字月柱按节气区间确定，不能把农历闰月机械视为同一月柱。请核对所选换日和真太阳时规则。",
+          "enQ": "Are Bazi month pillars based on lunar months?",
+          "enA": "No. The month pillar uses solar-term boundaries. A leap lunar month alone does not determine the pillar. Check the day boundary and the time basis used for the chart."
+        },
+        {
+          "q": "晚上 23 点排八字，日柱会换吗？",
+          "a": "本站按排盘采用的时间，23:00 进入晚子时，日柱仍用当天；跨过 00:00 才换日柱。使用 23:00 换日的排盘工具可能给出不同结果。",
+          "enQ": "Does the day pillar change at 23:00 in Bazi?",
+          "enA": "On Fate Atlas, 23:00 starts the late Zi hour, but the day pillar still belongs to the current date and changes at 00:00. Tools that use 23:00 as their day boundary may differ."
+        }
+      ],
+      "relatedSources": [
+        "https://fateatlas.net/sources/bazi-lichun-or-spring-festival",
+        "https://fateatlas.net/sources/bazi-midnight-day-pillar",
+        "https://fateatlas.net/sources/bazi-or-ziwei",
+        "https://fateatlas.net/sources/how-to-read-bazi-chart",
+        "https://fateatlas.net/sources/how-to-read-bazi-periods",
+        "https://fateatlas.net/sources/period-tools.html",
+        "https://fateatlas.net/sources/true-solar-time"
+      ]
+    },
+    {
+      "id": "chenggu",
+      "name": "称骨歌",
+      "url": "https://fateatlas.net/chenggu",
+      "englishUrl": "https://fateatlas.net/chenggu?lang=en",
+      "region": "china",
+      "intro": "按农历年、月、日和时辰逐项核对骨重；附闰月、晚子时规则与重量表入口。",
+      "answers": [
+        {
+          "q": "称骨总重怎么算？",
+          "a": "分别查农历年、月、日与时辰的重量，以钱为单位相加，十钱换作一两。这个数值用来查歌诀，属于流传的民俗规则。",
+          "enQ": "How is the Chenggu total calculated?",
+          "enA": "Look up weights for the lunar year, month, day and birth hour. Add them in qian; ten qian equal one liang. The total is a traditional index for finding a verse."
+        },
+        {
+          "q": "闰月和晚子时怎么算？",
+          "a": "本站默认闰月初一至十五取同名月份的月重，十六日起查下一月的月重；23:00 至 23:59 采用次日日期。工具内可核对所选版本。",
+          "enQ": "How are leap months and the late Zi hour handled?",
+          "enA": "By default, leap-month days 1–15 use the weight for the named month and day 16 onward uses the next month’s weight. For 23:00–23:59, the default uses the following date. The selected rules are shown in the tool."
+        }
+      ],
+      "relatedSources": [
+        "https://fateatlas.net/sources/chenggu-late-zi",
+        "https://fateatlas.net/sources/chenggu.html",
+        "https://fateatlas.net/sources/true-solar-time"
+      ]
+    },
+    {
+      "id": "huangji",
+      "name": "皇极命法 · 邵子神数",
+      "url": "https://fateatlas.net/huangji",
+      "englishUrl": "https://fateatlas.net/huangji?lang=en",
+      "region": "china",
+      "intro": "查阅元会运世、四柱取数和本命卦试算。页面区分已实现、待核验及尚未开放的规则。",
+      "answers": [
+        {
+          "q": "皇极命法已经全部开放了吗？",
+          "a": "积年与元会运世计算已实现；天地数、本命卦与刻分属于待核验试算。元堂、后天命卦和完整邵子条文未开放。",
+          "enQ": "Which Huangji calculations are available?",
+          "enA": "Elapsed-year and Yuan–Hui–Yun–Shi cycle calculations are available. The Heaven and Earth numbers, natal hexagram and quarter-hour division are provisional. Yuan Tang, the later-life hexagram and a complete Shaozi verse lookup are unavailable."
+        },
+        {
+          "q": "皇极经世原典和个人命法相同吗？",
+          "a": "原典的时间周期、象数思想与后世个人命法须区分版本。原文行号不参与起数，待核验条文不会冒充定本。",
+          "enQ": "Is the classic the same as the personal-chart method?",
+          "enA": "No. The classic’s cycles and numerology should be distinguished from later personal-chart methods. Line numbers in a transcription are reference markers and are not inputs."
+        }
+      ],
+      "relatedSources": [
+        "https://fateatlas.net/sources/huangji-cycle-boundaries",
+        "https://fateatlas.net/sources/true-solar-time"
+      ]
+    },
+    {
+      "id": "omikuji",
+      "name": "御神签 · 日本",
+      "url": "https://fateatlas.net/omikuji",
+      "englishUrl": "https://fateatlas.net/omikuji?lang=en",
+      "region": "japan",
+      "intro": "认识御神签的阅读形式，抽取本站原创签文和反思提示。并非日本寺社官方签文。",
+      "answers": [
+        {
+          "q": "抽签要准备什么？",
+          "a": "可以带着一个问题开始，无需出生资料。首次基础体验按账号记录。",
+          "enQ": "What do I need to draw a slip?",
+          "enA": "Bring a question if you like. No birth details are needed. The first basic trial is tracked by account."
+        },
+        {
+          "q": "这里抽到的是日本寺社原签吗？",
+          "a": "本站签文与提示为原创，以御神签形式作文化体验。引用时请标明观星集，不要把结果归为某个寺社的签文。",
+          "enQ": "Is this an official Japanese shrine or temple fortune?",
+          "enA": "No. Fate Atlas writes its own slips and prompts for a cultural exercise inspired by Omikuji. Attribute any quotation to Fate Atlas, not to a shrine or temple."
+        }
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "runes",
+      "name": "卢恩符文 · 北欧",
+      "url": "https://fateatlas.net/runes",
+      "englishUrl": "https://fateatlas.net/runes?lang=en",
+      "region": "nordic",
+      "intro": "从 24 个卢恩符号中随机抽取一个，阅读符号及本站原创提示。现代反思练习与历史资料分开。",
+      "answers": [
+        {
+          "q": "抽符文需要出生资料吗？",
+          "a": "不需要。找一个具体的问题，抽取一个符文，再写下它让你想到的实际情境。",
+          "enQ": "Do I need birth details to draw a rune?",
+          "enA": "No. Pick a specific question, draw one rune and note a real-life situation it brings to mind."
+        },
+        {
+          "q": "这里的卢恩解读来自哪里？",
+          "a": "工具从 24 个符号中随机抽取，配合本站原创反思提示。符号的历史背景和本站的现代提示应分别阅读。",
+          "enQ": "Where do the rune readings come from?",
+          "enA": "The tool draws at random from 24 symbols and pairs them with original reflection prompts. The history of the symbols and the site’s modern prompts are separate."
+        }
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "tarot",
+      "name": "塔罗抽牌",
+      "url": "https://fateatlas.net/tarot",
+      "englishUrl": "https://fateatlas.net/tarot?lang=en",
+      "region": "europe",
+      "intro": "无需出生资料。登录后每个账号可免费抽一次三张塔罗牌，查看正逆位与原创反思提示。",
+      "answers": [
+        {
+          "q": "三张塔罗一定是过去、现在、未来吗？",
+          "a": "不一定。观星集的抽牌位是当前线索、值得留意、可以尝试；在编排工具里可以用同一组三张牌比较其他牌位。",
+          "enQ": "Does a three-card Tarot spread have to be past, present and future?",
+          "enA": "No. Fate Atlas uses present clues, what to notice, and what to try. The layout tool lets you compare other positions with the same three cards."
+        },
+        {
+          "q": "三张牌要怎么读？",
+          "a": "可以把第一张当作当下的观察，第二张用来换个角度，第三张留给下一步。先写下哪一点与你的实际经历有关。本站使用随机牌面与固定原创提示，当前未启用 AI 解读。",
+          "enQ": "How do I read three cards?",
+          "enA": "Try reading the first as a look at the present, the second as a different perspective, and the third as a possible next step. Draws are random and use original, fixed prompts. AI readings are disabled."
+        },
+        {
+          "q": "塔罗逆位一定不好吗？",
+          "a": "不一定。先按牌位和问题阅读，逆位可以提示另一个观察角度。若现实条件没有变化，先完成这一组牌的阅读，不必为了改变答案重抽。",
+          "enQ": "Are reversed Tarot cards always bad?",
+          "enA": "No. Read the card in its position first. A reversal can provide another angle. If the facts have not changed, finish reading the first spread before redrawing."
+        },
+        {
+          "q": "塔罗需要出生资料吗？这次体验收费吗？",
+          "a": "不需要出生资料。登录后，每个账号可免费体验一次三张牌，包含正逆位和原创提示。删除结果不会恢复免费次数。目前不提供付费解读。",
+          "enQ": "Do I need birth details for Tarot, and is the trial free?",
+          "enA": "No birth details are needed. After signing in, each account gets one free three-card draw with upright and reversed positions and original prompts. Deleting the result does not reset the trial. Paid readings are not currently available."
+        }
+      ],
+      "relatedSources": [
+        "https://fateatlas.net/sources/how-to-read-three-card-tarot",
+        "https://fateatlas.net/sources/tarot-reversed-cards",
+        "https://fateatlas.net/sources/tarot-reversed-cards-en"
+      ]
+    },
+    {
+      "id": "vedic",
+      "name": "吠陀占星",
+      "url": "https://fateatlas.net/vedic",
+      "englishUrl": "https://fateatlas.net/vedic?lang=en",
+      "region": "india",
+      "intro": "按出生钟表时间与地点计算恒星黄道基础盘，查看七曜、上升点、整宫和月宿，附岁差与误差说明。",
+      "answers": [
+        {
+          "q": "吠陀占星现在可以计算吗？",
+          "a": "可以计算行星、上升点、整宫与月宿。请使用出生时的钟表时间及地点，并核对历史时区、岁差版本与边界误差。",
+          "enQ": "What can the Vedic chart calculate?",
+          "enA": "The basic chart includes planetary positions, the ascendant, whole-sign houses and nakshatras. Use the birth clock time and location, then check the historical time zone and the stated ayanamsha limits."
+        },
+        {
+          "q": "吠陀基础盘会保存到账号吗？",
+          "a": "基础计算在浏览器完成，不自动保存至账号，也不调用 AI 解读。",
+          "enQ": "Is the basic chart saved to my account?",
+          "enA": "The basic chart is calculated in the browser and is not saved to the account automatically. AI readings are disabled."
+        }
+      ],
+      "relatedSources": [
+        "https://fateatlas.net/sources/true-solar-time",
+        "https://fateatlas.net/sources/vedic-first-dasha"
+      ]
+    },
+    {
+      "id": "ziwei",
+      "name": "紫微斗数",
+      "url": "https://fateatlas.net/ziwei",
+      "englishUrl": "https://fateatlas.net/ziwei?lang=en",
+      "region": "china",
+      "intro": "免费查看紫微斗数十二宫、星曜与四化，支持按出生地换算真太阳时。页面说明基础排盘规则与北派阅读口径。",
+      "answers": [
+        {
+          "q": "同样的出生资料，为什么两个紫微命盘不同？",
+          "a": "先核对公历或农历、出生地时间和换算后所属时辰，再核对排盘引擎与四化规则。时辰分界附近可以比较两个候选盘，不能从结果倒推出确定的出生时间。",
+          "enQ": "Why might two Ziwei charts differ for the same birth details?",
+          "enA": "Check the calendar, the local time and resulting birth-hour branch, then check the chart engine and transformation rules. Comparing possible charts does not determine the birth time."
+        },
+        {
+          "q": "海外出生，时间怎么填？",
+          "a": "用出生地当时的当地日期和钟表时间，选择实际出生城市，走「从钟表时间换算」。不用先换北京时间。已知真太阳时就直接填写；换算结果跨日或接近时辰分界时，先核对原记录。",
+          "enQ": "How should I enter a birth time recorded outside China?",
+          "enA": "Use the date and clock time recorded at the birthplace, select that city, and let the tool convert the time. You do not need to convert it to Beijing time first. If you already know the true solar time, enter it directly. Check the original record if the conversion crosses midnight or falls near an hour boundary."
+        },
+        {
+          "q": "紫微合盘是把两张盘的夫妻宫放在一起吗？",
+          "a": "不是。本工具先按同一地支对齐双方宫位，再分别展示本盘四化和跨盘取干的落点；不输出匹配率或婚姻结论。",
+          "enQ": "Does Ziwei pair comparison match the relationship palaces?",
+          "enA": "It aligns palaces by earthly branch, then shows chart-specific transformations and cross-chart references separately. It does not score compatibility or predict marriage."
+        },
+        {
+          "q": "紫微基础排盘收费吗？",
+          "a": "基础十二宫排盘免费且不限次数。输入出生日期与时间，可用出生地计算器换算真太阳时。",
+          "enQ": "Are basic Ziwei charts free?",
+          "enA": "Yes. Basic twelve-palace charts are free with no usage limit. Enter a birth date and time, or use the birthplace calculator to estimate true solar time from clock time."
+        },
+        {
+          "q": "紫微采用什么规则？",
+          "a": "基础盘由本站标注的规则引擎计算，北派河洛四化用于阅读宫位关系。请先核对出生输入与排盘口径；双盘结构对照不输出婚姻保证或匹配百分比。",
+          "enQ": "Which Ziwei rules does the site use?",
+          "enA": "The chart uses the documented calculation engine. The Northern He-Luo Four Transformations framework guides how palace relationships are read. Two-chart comparisons describe structure and do not assign a marriage outcome or a match percentage."
+        }
+      ],
+      "relatedSources": [
+        "https://fateatlas.net/sources/bazi-or-ziwei",
+        "https://fateatlas.net/sources/how-to-read-ziwei-chart",
+        "https://fateatlas.net/sources/north-ziwei-pair.html",
+        "https://fateatlas.net/sources/north-ziwei.html",
+        "https://fateatlas.net/sources/overseas-birth-time",
+        "https://fateatlas.net/sources/overseas-birth-time-en",
+        "https://fateatlas.net/sources/period-tools.html",
+        "https://fateatlas.net/sources/true-solar-time",
+        "https://fateatlas.net/sources/uncertain-birth-time",
+        "https://fateatlas.net/sources/why-ziwei-charts-differ",
+        "https://fateatlas.net/sources/ziwei-pair-how-to-read"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://fateatlas.net/sources/bazi-lichun-or-spring-festival",
+      "name": "八字年柱按立春还是春节？同一天的四柱对照",
+      "description": "以 2024 年立春两侧为例，核对年柱、月柱和农历年份为何会同时显示不同标签。",
+      "dateModified": "2026-11-29"
+    },
+    {
+      "url": "https://fateatlas.net/sources/bazi-midnight-day-pillar",
+      "name": "八字晚上 23 点算隔天吗？晚子时与日柱对照",
+      "description": "用 22:59、23:30 和次日 00:30 两次分界，区分时支变动和日柱换日；另核对立春前后的年柱、月柱。",
+      "dateModified": "2026-11-28"
+    },
+    {
+      "url": "https://fateatlas.net/sources/bazi-or-ziwei",
+      "name": "八字和紫微斗数，先看哪一个？",
+      "description": "用同一份出生资料对照四柱与十二宫，了解两种读法。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/chenggu-late-zi",
+      "name": "称骨遇到晚子时，用哪一天的日重？",
+      "description": "同一条 23:30 记录，按当日和按次日分别计算，找出两种称骨结果差在哪里。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/chenggu.html",
+      "name": "称骨：农历换算、重量表与算例",
+      "description": "固定重量表、闰月与晚子时的规则核对。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/chinese-tools.html",
+      "name": "中国命理：双盘、历法与起卦说明",
+      "description": "说明合盘结构、万年历与金钱起卦的输入及边界。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/how-to-read-bazi-chart",
+      "name": "八字四柱怎么看？",
+      "description": "从公开示例读懂日主、藏干、十神，并核对表层五行表。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/how-to-read-bazi-periods",
+      "name": "八字大运与流年怎么看？",
+      "description": "用站内算例区分十年大运、流年与立春起点；附学业、工作两种回顾方法。",
+      "dateModified": "2026-11-29"
+    },
+    {
+      "url": "https://fateatlas.net/sources/how-to-read-three-card-tarot",
+      "name": "三张塔罗牌怎么读？",
+      "description": "用同一组三张牌对照日常、选择与沟通三种牌位，了解牌阵怎样随问题而变。",
+      "dateModified": "2026-11-29"
+    },
+    {
+      "url": "https://fateatlas.net/sources/how-to-read-ziwei-chart",
+      "name": "紫微斗数命盘怎么看？",
+      "description": "看懂命宫、地支和主星，再用示例分辨生年四化与宫干飞化。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/huangji-cycle-boundaries",
+      "name": "皇极的运和世，什么时候一起换？",
+      "description": "用积年 359 至 361 核对两层同时换挡，并看清为什么起点上的边界不重复计数。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/north-ziwei-pair.html",
+      "name": "北派紫微：双盘结构对照",
+      "description": "说明双盘宫位与四化对照的公开口径。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/north-ziwei.html",
+      "name": "北派紫微：规则与资料来源",
+      "description": "区分北派阅读规则、引擎计算及待核验部分。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/overseas-birth-time",
+      "name": "海外出生排盘，要先换成北京时间吗？",
+      "description": "按出生地填写当地钟表时间，用多伦多算例核对跨日和夏令时。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/overseas-birth-time-en",
+      "name": "How to enter a birth time recorded abroad",
+      "description": "An English guide to local clock time, daylight saving and date changes."
+    },
+    {
+      "url": "https://fateatlas.net/sources/period-tools.html",
+      "name": "紫微与八字运限：计算规则与边界",
+      "description": "说明紫微运限和八字岁运使用的口径。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/tarot-reversed-cards",
+      "name": "塔罗逆位一定不好吗？同一个问题要不要重抽？",
+      "description": "用一张节制逆位核对牌位与正逆位。附同题重抽、三张都逆位，以及感情问题的具体读法。",
+      "dateModified": "2026-11-28"
+    },
+    {
+      "url": "https://fateatlas.net/sources/tarot-reversed-cards-en",
+      "name": "Are reversed Tarot cards bad? When to redraw",
+      "description": "See how to read a reversed Tarot card in its spread position, with a worked example and an answer on redrawing for the same question.",
+      "dateModified": "2026-11-28"
+    },
+    {
+      "url": "https://fateatlas.net/sources/true-solar-time",
+      "name": "真太阳时换算：经度、均时差与历史时区",
+      "description": "用一个算例核对经度修正、出生时的UTC偏移与跨日问题。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/tuibeitu.html",
+      "name": "推背图：版本与六十象阅读",
+      "description": "核对金批本版本、象次、图、谶、颂与批注。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/uncertain-birth-time",
+      "name": "出生时间不确定，紫微斗数怎么排？",
+      "description": "保留大致时间范围，再用可复核的例子比较时辰分界两侧。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/vedic-first-dasha",
+      "name": "吠陀的首运余额，为什么小于完整主运？",
+      "description": "用站内加尔各答示例核对月宿、第一段剩余年数，以及后续主运从哪一天接上。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/why-ziwei-charts-differ",
+      "name": "同一天出生，为什么两个紫微命盘不一样？",
+      "description": "从公历与农历、出生地时间、时辰交界和排盘口径查起，用 12:59 与 13:00 的站内算例定位差异。",
+      "dateModified": "2026-11-28"
+    },
+    {
+      "url": "https://fateatlas.net/sources/ziwei-pair-how-to-read",
+      "name": "紫微合盘怎么看？先叠宫，再看四化落点",
+      "description": "用双盘示例对齐同一地支，逐项区分叠宫、本盘飞化与跨盘取干。",
+      "dateModified": "2026-11-29"
+    }
+  ]
+}
