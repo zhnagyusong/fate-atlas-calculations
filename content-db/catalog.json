@@ -33,12 +33,19 @@
           "a": "本站按排盘采用的时间，23:00 进入晚子时，日柱仍用当天；跨过 00:00 才换日柱。使用 23:00 换日的排盘工具可能给出不同结果。",
           "enQ": "Does the day pillar change at 23:00 in Bazi?",
           "enA": "On Fate Atlas, 23:00 starts the late Zi hour, but the day pillar still belongs to the current date and changes at 00:00. Tools that use 23:00 as their day boundary may differ."
+        },
+        {
+          "q": "清明当天的八字月柱怎么查？",
+          "a": "看交接时刻。本站算例中，2024 年 4 月 4 日 15:02 仍是丁卯月，15:03 已是戊辰月，其他三柱未变。",
+          "enQ": "How do I check the Bazi month pillar on Qingming?",
+          "enA": "Use the solar-term boundary, not the date alone. In the site example, the month pillar changes between 15:02 and 15:03 on 4 April 2024, while the other pillars stay the same."
         }
       ],
       "relatedSources": [
         "https://fateatlas.net/sources/bazi-lichun-or-spring-festival",
         "https://fateatlas.net/sources/bazi-midnight-day-pillar",
         "https://fateatlas.net/sources/bazi-or-ziwei",
+        "https://fateatlas.net/sources/bazi-qingming-month-pillar",
         "https://fateatlas.net/sources/how-to-read-bazi-chart",
         "https://fateatlas.net/sources/how-to-read-bazi-periods",
         "https://fateatlas.net/sources/period-tools",
@@ -60,6 +67,12 @@
           "enA": "Look up weights for the lunar year, month, day and birth hour. Add them in qian; ten qian equal one liang. The total is a traditional index for finding a verse."
         },
         {
+          "q": "闰月十六为什么会得到两个骨重？",
+          "a": "同一生日若分别选了不同的闰月口径，先检查月重。本站算例中，闰二月十六按同月得三两七钱，按十六日起取次月月重得四两八钱。",
+          "enQ": "Why can day 16 of a leap lunar month yield two totals?",
+          "enA": "Check the month-weight rule. In the worked example, using the named month gives 3 liang 7 qian, while switching the month weight from day 16 gives 4 liang 8 qian."
+        },
+        {
           "q": "闰月和晚子时怎么算？",
           "a": "本站默认闰月初一至十五取同名月份的月重，十六日起查下一月的月重；23:00 至 23:59 采用次日日期。工具内可核对所选版本。",
           "enQ": "How are leap months and the late Zi hour handled?",
@@ -69,6 +82,7 @@
       "relatedSources": [
         "https://fateatlas.net/sources/chenggu",
         "https://fateatlas.net/sources/chenggu-late-zi",
+        "https://fateatlas.net/sources/chenggu-leap-month-boundary",
         "https://fateatlas.net/sources/true-solar-time"
       ]
     },
@@ -119,7 +133,9 @@
           "enA": "No. Fate Atlas writes its own slips and prompts for a cultural exercise inspired by Omikuji. Attribute any quotation to Fate Atlas, not to a shrine or temple."
         }
       ],
-      "relatedSources": []
+      "relatedSources": [
+        "https://fateatlas.net/sources/omikuji-method-evidence"
+      ]
     },
     {
       "id": "runes",
@@ -142,7 +158,9 @@
           "enA": "The tool draws at random from 24 symbols and pairs them with original reflection prompts. The history of the symbols and the site’s modern prompts are separate."
         }
       ],
-      "relatedSources": []
+      "relatedSources": [
+        "https://fateatlas.net/sources/elder-futhark-method-evidence"
+      ]
     },
     {
       "id": "tarot",
@@ -206,6 +224,7 @@
       ],
       "relatedSources": [
         "https://fateatlas.net/sources/true-solar-time",
+        "https://fateatlas.net/sources/vedic-ephemeris-verification",
         "https://fateatlas.net/sources/vedic-first-dasha"
       ]
     },
@@ -282,6 +301,12 @@
       "description": "用同一份出生资料对照四柱与十二宫，了解两种读法。"
     },
     {
+      "url": "https://fateatlas.net/sources/bazi-qingming-month-pillar",
+      "name": "清明当天八字月柱怎么变？丁卯与戊辰的对照",
+      "description": "核对 2024 年清明前后一分：同一天、同一时辰，为什么只换月柱。",
+      "dateModified": "2026-11-29"
+    },
+    {
       "url": "https://fateatlas.net/sources/chenggu",
       "name": "称骨：农历换算、重量表与算例",
       "description": "固定重量表、闰月与晚子时的规则核对。"
@@ -292,9 +317,27 @@
       "description": "同一条 23:30 记录，按当日和按次日分别计算，找出两种称骨结果差在哪里。"
     },
     {
+      "url": "https://fateatlas.net/sources/chenggu-leap-month-boundary",
+      "name": "称骨闰月十五和十六怎么算？四个结果对照",
+      "description": "用闰二月十五、十六隔离月重与日重，区分按同月和十六日起查次月。",
+      "dateModified": "2026-11-29"
+    },
+    {
       "url": "https://fateatlas.net/sources/chinese-tools",
       "name": "中国命理：双盘、历法与起卦说明",
       "description": "说明合盘结构、万年历与金钱起卦的输入及边界。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/coin-cast-moving-lines",
+      "name": "金钱起卦怎么排六爻？用 6 和 9 核对动爻",
+      "description": "按初爻到上爻录入六个数字，逐爻核对水火既济如何变为震为雷。",
+      "dateModified": "2026-11-29"
+    },
+    {
+      "url": "https://fateatlas.net/sources/elder-futhark-method-evidence",
+      "name": "北欧卢恩：24 个古弗萨克符号如何与现代提示区分",
+      "description": "用大学和博物馆资料核对文字系统，用 Fehu 和 Hagalaz 检查站内标签的来历。",
+      "dateModified": "2026-11-29"
     },
     {
       "url": "https://fateatlas.net/sources/how-to-read-bazi-chart",
@@ -332,6 +375,12 @@
       "url": "https://fateatlas.net/sources/north-ziwei-pair",
       "name": "北派紫微：双盘结构对照",
       "description": "说明双盘宫位与四化对照的公开口径。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/omikuji-method-evidence",
+      "name": "日本御神签：寺社传统、本站抽签与主题检索",
+      "description": "核对传统抽签形式、本站七条原创签文，以及为什么标签排序不等于抽签概率。",
+      "dateModified": "2026-11-29"
     },
     {
       "url": "https://fateatlas.net/sources/overseas-birth-time",
@@ -374,6 +423,12 @@
       "url": "https://fateatlas.net/sources/uncertain-birth-time",
       "name": "出生时间不确定，紫微斗数怎么排？",
       "description": "保留大致时间范围，再用可复核的例子比较时辰分界两侧。"
+    },
+    {
+      "url": "https://fateatlas.net/sources/vedic-ephemeris-verification",
+      "name": "印度吠陀排盘：用九组星历算例核对位置与误差",
+      "description": "公开对照条件、九组样本最大偏差、计算版本和边界，区分星历验算与占星解释。",
+      "dateModified": "2026-11-29"
     },
     {
       "url": "https://fateatlas.net/sources/vedic-first-dasha",
