@@ -61,5 +61,5 @@ test('local calculation and exports exclude unrelated personal data and cannot g
  const a=calculateVedic({...sample,name:'private-name',email:'private-email',apiKey:'private-secret',gender:'private-gender'}),text=JSON.stringify(a);
  assert.doesNotMatch(text,/private-name|private-email|private-secret|private-gender/);assert.deepEqual(a.privacy,{calculation:'browser-local',stored:false,accountWritten:false});assert.equal(a.profile.liveAi,false);assert.equal(a.profile.paidReading,false);
  const source=readFileSync('src/vedic.js','utf8');assert.doesNotMatch(source,/\bfetch\s*\(|localStorage|sessionStorage|OPENAI_API_KEY/);
- const provenance=JSON.parse(readFileSync('src/vendor/astronomy-engine.provenance.json'));assert.equal(createHash('sha256').update(readFileSync('src/vendor/astronomy-engine-2.1.19.mjs')).digest('hex'),provenance.sha256);
+ const provenance=JSON.parse(readFileSync('src/vendor/astronomy-engine.provenance.json'));const vendorText=readFileSync('src/vendor/astronomy-engine-2.1.19.mjs','utf8');assert.equal(createHash('sha256').update(vendorText.replace(/\r\n/g,'\n')).digest('hex'),provenance.sha256);
 });
